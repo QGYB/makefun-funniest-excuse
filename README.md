@@ -10,4 +10,4 @@ Run with Node.js 22.18 or later:
 MAKEFUN_OUTPUT_DIR=. node main.ts
 ```
 
-The program writes a single 100-character excuse to `entry.txt` in the specified directory. It defaults to `/output`.
+The program writes a single 97-character excuse to `entry.txt` in the specified directory. It defaults to `/output`.
