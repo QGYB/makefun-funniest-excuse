@@ -6,9 +6,9 @@
 
 ## The excuse
 
-> I sent it Friday, but to the wrong Dave, and he sent back notes, and honestly Dave's notes are good.
+> I gave my nan remote access to fix her email and she's been in my computer since Sunday. She's tidied.
 
-100 characters, one line.
+102 characters, one line.
 
 ## Run it
 
@@ -22,23 +22,34 @@ The program writes the excuse to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/
 
 ## Why this line works
 
-- **It is a real excuse.** The work was done and sent on time. It just went to the wrong person, which every office with two Daves has seen happen.
-- **The laugh comes twice.** "The wrong Dave" is the first turn. The second is that the wrong Dave did the review anyway, and the speaker has quietly switched sides.
-- **The detail is human.** A named colleague, a Friday, a set of notes. Nothing in it is a vague apology.
-- **It sounds spoken.** It runs on with "and... and... and honestly" the way a person explains themselves when they know how it sounds.
-- **It is not a stock excuse.** No eaten homework, traffic, wifi or alarm clock.
+- **It is a real excuse.** The work is on a computer the speaker can no longer use, and the reason is one any family's unofficial IT person recognises.
+- **The power runs the wrong way.** Remote access was meant to let the speaker into nan's machine. She came through it in the other direction and has not left.
+- **The laugh is two words long.** "She's tidied." is said flat, as a fact, and the listener works out the damage for themselves: every file is somewhere sensible now, and nothing can be found.
+- **The detail is human.** A nan, her email, a Sunday. Nobody is being vague or sorry.
+- **It sounds spoken.** One run-on sentence and then a short one, which is how people deliver bad news about their own family.
+- **It is not a stock excuse.** No dog, traffic, wifi or alarm clock.
 
 ## Tournament note
 
-The line was picked by a local pairwise tournament using the published judge brief word for word, with every pair judged in both orders and scored by margin the way the real heat scores a game. The local judges were a different model from the contest's, so this is a guide, not a prediction.
+The line was picked by a local pairwise tournament using the published judge brief word for word. Every pair was judged in both A/B orders and scored the way the real heat scores a call: 0.5 plus a tenth of the margin to the line picked. The rule for replacing the previous entry was set before the final ran: at least 65% of picks against it over 20 order-swapped calls, and a winning record against the leaderboard neighbours.
 
 | Stage | Field | Judge calls | Outcome |
 |---|---|---|---|
-| Screen | 48 candidates, each a different premise, 4 opponents each | 192 | Cut to 12 |
-| Round robin | 12 | 132 | This line ranked 1st (0.655); cut to 4 |
-| Final | 4 finalists plus the previous entry, 3 repeats | 60 | This line ranked 2nd (0.583) behind the banister line (0.625) |
-| Playoff | Top 3 plus the previous entry | 24 | This line ranked 1st (0.600) |
+| Screen | 48 new candidates, each a different premise, 4 opponents each | 192 | This line ranked 1st (8 of 8 picks, score 0.762); cut to 12 |
+| Round robin | 12, everyone plays everyone | 132 | This line ranked 1st (19 of 22 picks, score 0.623); cut to 4 |
+| Final | 4 finalists against the previous entry and the 10 entries ranked 56 to 66 in round 2 | 240 | This line ranked 1st of the 4 |
 
-The previous entry, "It's done, it's just on the laptop at my ex's, and I'm not ready to see how happy the dog is without me.", was one of the 48 and had to be beaten head-to-head to be replaced. This line beat it in every stage they met: 0.550, 0.650 and 0.600 of the score, including all 4 playoff calls.
+Final results for this line:
 
-The top was close. "I got my head stuck in the banister proving to my kid you can't get your head stuck in the banister." won the final round and is roughly level with this line head-to-head, but it only drew with the previous entry in the playoff. This line was chosen for being first or second in every round and the only one to beat the previous entry every time.
+| Opponent | Calls | Picked | Mean score |
+|---|---|---|---|
+| Previous entry | 20 (10 in each order) | 18 (90%): 10 of 10 as Entry A, 8 of 10 as Entry B | 0.625 |
+| 10 neighbours, ranks 56 to 66 | 40 (2 in each order per neighbour) | 40 (100%), all 10 matchups won | 0.742 |
+
+The previous entry was "It's done, it's just on the laptop at my ex's, and I'm not ready to see how happy the dog is without me." It ranked 61st of 3,223 in round 2 and had beaten all 10 of the same neighbours in an earlier local tournament, so it was the line to beat.
+
+Three things to keep in mind when reading these numbers:
+
+- **The wins over the previous entry were narrow.** Every one of the 20 calls was decided by a margin of 1 or 2 out of 5. The judges liked both lines and preferred the two-word ending.
+- **All four finalists beat the previous entry**, with 75% to 90% of picks. The other three were the wrong-Zoom bowling treasurer, the wife's pros-and-cons list with subheadings, and the grandmother who died again. This line had the best record of the four.
+- **The local judges were a different model from the contest's**, and the same family of model that wrote the candidates, so they may favour this style of line. The earlier neighbour tournament matched the real leaderboard order only loosely (rank correlation 0.56). This is a guide, not a prediction.
